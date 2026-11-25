@@ -1,0 +1,16 @@
+# Сгенерировано scripts/build-backstage-catalog.py --write-catalog-info из фактов; руками не править.
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "coucou"
+  description: "**A tiny friend that lives in your Mac's notch — or at the top of your screen on Windows and Linux — and keeps an eye on your AI coding agent sessions. And now on your iPhone too.**"
+  annotations:
+    github.com/project-slug: "larushkinev-cell/coucou"
+    backstage.io/techdocs-ref: "url:https://github.com/larushkinev-cell/coucou/tree/main"
+spec:
+  type: "service"
+  lifecycle: "production"
+  owner: "group:default/asguard"
+  system: "asguard"
